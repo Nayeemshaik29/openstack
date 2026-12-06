@@ -1,5 +1,7 @@
 # Full Stack Open 🎓
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Full Stack Open banner"/></p>
+
 > My solutions to the University of Helsinki's **[Full Stack Open](https://fullstackopen.com)** course: modern web development with React, Node.js and more.
 
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
